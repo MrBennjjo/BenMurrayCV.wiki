@@ -1,2 +1,3 @@
-_Ben Murray CV_
+***
+Site was built with [Django](https://www.djangoproject.com/)
 ***
